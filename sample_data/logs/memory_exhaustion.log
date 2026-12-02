@@ -1,0 +1,357 @@
+{"timestamp": "2025-03-14T08:00:00Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 56ms"}
+{"timestamp": "2025-03-14T08:00:25Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 37ms"}
+{"timestamp": "2025-03-14T08:00:47Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 88ms"}
+{"timestamp": "2025-03-14T08:01:15Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 46ms"}
+{"timestamp": "2025-03-14T08:01:39Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 40ms"}
+{"timestamp": "2025-03-14T08:02:03Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 21ms"}
+{"timestamp": "2025-03-14T08:02:31Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 52ms"}
+{"timestamp": "2025-03-14T08:02:55Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 65ms"}
+{"timestamp": "2025-03-14T08:03:21Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 67ms"}
+{"timestamp": "2025-03-14T08:03:44Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 78ms"}
+{"timestamp": "2025-03-14T08:04:12Z", "level": "info", "service": "shop-api", "message": "GET /health 200 56ms"}
+{"timestamp": "2025-03-14T08:04:13Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T08:04:36Z", "level": "info", "service": "shop-api", "message": "GET /health 200 57ms"}
+{"timestamp": "2025-03-14T08:05:02Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 70ms"}
+{"timestamp": "2025-03-14T08:05:26Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 75ms"}
+{"timestamp": "2025-03-14T08:05:50Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 23ms"}
+{"timestamp": "2025-03-14T08:06:15Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 84ms"}
+{"timestamp": "2025-03-14T08:06:40Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 36ms"}
+{"timestamp": "2025-03-14T08:07:03Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 70ms"}
+{"timestamp": "2025-03-14T08:07:30Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 53ms"}
+{"timestamp": "2025-03-14T08:07:55Z", "level": "info", "service": "shop-api", "message": "GET /health 200 59ms"}
+{"timestamp": "2025-03-14T08:08:18Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 30ms"}
+{"timestamp": "2025-03-14T08:08:45Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 53ms"}
+{"timestamp": "2025-03-14T08:09:11Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 33ms"}
+{"timestamp": "2025-03-14T08:09:34Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 76ms"}
+{"timestamp": "2025-03-14T08:09:58Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 54ms"}
+{"timestamp": "2025-03-14T08:10:22Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 59ms"}
+{"timestamp": "2025-03-14T08:10:45Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 27ms"}
+{"timestamp": "2025-03-14T08:11:08Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 55ms"}
+{"timestamp": "2025-03-14T08:11:33Z", "level": "info", "service": "shop-api", "message": "GET /health 200 38ms"}
+{"timestamp": "2025-03-14T08:11:55Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 23ms"}
+{"timestamp": "2025-03-14T08:12:19Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 55ms"}
+{"timestamp": "2025-03-14T08:12:44Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 72ms"}
+{"timestamp": "2025-03-14T08:13:06Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 25ms"}
+{"timestamp": "2025-03-14T08:13:29Z", "level": "info", "service": "shop-api", "message": "GET /health 200 37ms"}
+{"timestamp": "2025-03-14T08:13:55Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 49ms"}
+{"timestamp": "2025-03-14T08:14:17Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 85ms"}
+{"timestamp": "2025-03-14T08:14:42Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 79ms"}
+{"timestamp": "2025-03-14T08:15:07Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 80ms"}
+{"timestamp": "2025-03-14T08:15:32Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 49ms"}
+{"timestamp": "2025-03-14T08:15:57Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 81ms"}
+{"timestamp": "2025-03-14T08:16:19Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 50ms"}
+{"timestamp": "2025-03-14T08:16:42Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 71ms"}
+{"timestamp": "2025-03-14T08:17:05Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 24ms"}
+{"timestamp": "2025-03-14T08:17:29Z", "level": "info", "service": "shop-api", "message": "GET /health 200 32ms"}
+{"timestamp": "2025-03-14T08:17:54Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 81ms"}
+{"timestamp": "2025-03-14T08:18:19Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 39ms"}
+{"timestamp": "2025-03-14T08:18:46Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 58ms"}
+{"timestamp": "2025-03-14T08:19:12Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 52ms"}
+{"timestamp": "2025-03-14T08:19:37Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 27ms"}
+{"timestamp": "2025-03-14T08:20:01Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 23ms"}
+{"timestamp": "2025-03-14T08:20:27Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 52ms"}
+{"timestamp": "2025-03-14T08:20:49Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 77ms"}
+{"timestamp": "2025-03-14T08:21:16Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 67ms"}
+{"timestamp": "2025-03-14T08:21:38Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 38ms"}
+{"timestamp": "2025-03-14T08:21:39Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T08:22:02Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 68ms"}
+{"timestamp": "2025-03-14T08:22:30Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 46ms"}
+{"timestamp": "2025-03-14T08:22:53Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 60ms"}
+{"timestamp": "2025-03-14T08:23:19Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 85ms"}
+{"timestamp": "2025-03-14T08:23:41Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 32ms"}
+{"timestamp": "2025-03-14T08:24:09Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 35ms"}
+{"timestamp": "2025-03-14T08:24:31Z", "level": "info", "service": "shop-api", "message": "GET /health 200 19ms"}
+{"timestamp": "2025-03-14T08:24:55Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 28ms"}
+{"timestamp": "2025-03-14T08:25:20Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 44ms"}
+{"timestamp": "2025-03-14T08:25:44Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 47ms"}
+{"timestamp": "2025-03-14T08:26:12Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 30ms"}
+{"timestamp": "2025-03-14T08:26:38Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 83ms"}
+{"timestamp": "2025-03-14T08:27:03Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 26ms"}
+{"timestamp": "2025-03-14T08:27:26Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 79ms"}
+{"timestamp": "2025-03-14T08:27:54Z", "level": "info", "service": "shop-api", "message": "GET /health 200 39ms"}
+{"timestamp": "2025-03-14T08:28:17Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 37ms"}
+{"timestamp": "2025-03-14T08:28:45Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 51ms"}
+{"timestamp": "2025-03-14T08:29:07Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 18ms"}
+{"timestamp": "2025-03-14T08:29:29Z", "level": "info", "service": "shop-api", "message": "GET /health 200 32ms"}
+{"timestamp": "2025-03-14T08:29:56Z", "level": "info", "service": "shop-api", "message": "GET /health 200 79ms"}
+{"timestamp": "2025-03-14T08:30:22Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 70ms"}
+{"timestamp": "2025-03-14T08:30:46Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 41ms"}
+{"timestamp": "2025-03-14T08:31:13Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 24ms"}
+{"timestamp": "2025-03-14T08:31:37Z", "level": "info", "service": "shop-api", "message": "GET /health 200 77ms"}
+{"timestamp": "2025-03-14T08:32:03Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 82ms"}
+{"timestamp": "2025-03-14T08:32:29Z", "level": "info", "service": "shop-api", "message": "GET /health 200 74ms"}
+{"timestamp": "2025-03-14T08:32:53Z", "level": "info", "service": "shop-api", "message": "GET /health 200 64ms"}
+{"timestamp": "2025-03-14T08:33:17Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 73ms"}
+{"timestamp": "2025-03-14T08:33:40Z", "level": "info", "service": "shop-api", "message": "GET /health 200 40ms"}
+{"timestamp": "2025-03-14T08:34:04Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 62ms"}
+{"timestamp": "2025-03-14T08:34:26Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 69ms"}
+{"timestamp": "2025-03-14T08:34:49Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 65ms"}
+{"timestamp": "2025-03-14T08:35:13Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 20ms"}
+{"timestamp": "2025-03-14T08:35:41Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 63ms"}
+{"timestamp": "2025-03-14T08:36:03Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 41ms"}
+{"timestamp": "2025-03-14T08:36:28Z", "level": "info", "service": "shop-api", "message": "GET /health 200 27ms"}
+{"timestamp": "2025-03-14T08:36:50Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 79ms"}
+{"timestamp": "2025-03-14T08:37:17Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 56ms"}
+{"timestamp": "2025-03-14T08:37:44Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 48ms"}
+{"timestamp": "2025-03-14T08:38:11Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 57ms"}
+{"timestamp": "2025-03-14T08:38:38Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 86ms"}
+{"timestamp": "2025-03-14T08:39:03Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 82ms"}
+{"timestamp": "2025-03-14T08:39:31Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 54ms"}
+{"timestamp": "2025-03-14T08:39:57Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 50ms"}
+{"timestamp": "2025-03-14T08:40:23Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 89ms"}
+{"timestamp": "2025-03-14T08:40:47Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 67ms"}
+{"timestamp": "2025-03-14T08:41:10Z", "level": "info", "service": "shop-api", "message": "GET /health 200 26ms"}
+{"timestamp": "2025-03-14T08:41:37Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 57ms"}
+{"timestamp": "2025-03-14T08:42:05Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 79ms"}
+{"timestamp": "2025-03-14T08:42:30Z", "level": "info", "service": "shop-api", "message": "GET /health 200 26ms"}
+{"timestamp": "2025-03-14T08:42:53Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 56ms"}
+{"timestamp": "2025-03-14T08:43:15Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 68ms"}
+{"timestamp": "2025-03-14T08:43:42Z", "level": "info", "service": "shop-api", "message": "GET /health 200 88ms"}
+{"timestamp": "2025-03-14T08:44:08Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 20ms"}
+{"timestamp": "2025-03-14T08:44:31Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 44ms"}
+{"timestamp": "2025-03-14T08:44:55Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 33ms"}
+{"timestamp": "2025-03-14T08:45:22Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 40ms"}
+{"timestamp": "2025-03-14T08:45:49Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 34ms"}
+{"timestamp": "2025-03-14T08:46:16Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 89ms"}
+{"timestamp": "2025-03-14T08:46:38Z", "level": "info", "service": "shop-api", "message": "GET /health 200 37ms"}
+{"timestamp": "2025-03-14T08:47:01Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 56ms"}
+{"timestamp": "2025-03-14T08:47:23Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 39ms"}
+{"timestamp": "2025-03-14T08:47:47Z", "level": "info", "service": "shop-api", "message": "GET /health 200 68ms"}
+{"timestamp": "2025-03-14T08:48:11Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 60ms"}
+{"timestamp": "2025-03-14T08:48:33Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 21ms"}
+{"timestamp": "2025-03-14T08:49:00Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 56ms"}
+{"timestamp": "2025-03-14T08:49:23Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 38ms"}
+{"timestamp": "2025-03-14T08:49:49Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 47ms"}
+{"timestamp": "2025-03-14T08:50:11Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 86ms"}
+{"timestamp": "2025-03-14T08:50:39Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 66ms"}
+{"timestamp": "2025-03-14T08:51:02Z", "level": "info", "service": "shop-api", "message": "GET /health 200 42ms"}
+{"timestamp": "2025-03-14T08:51:28Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 57ms"}
+{"timestamp": "2025-03-14T08:51:56Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 22ms"}
+{"timestamp": "2025-03-14T08:52:19Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 57ms"}
+{"timestamp": "2025-03-14T08:52:44Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 28ms"}
+{"timestamp": "2025-03-14T08:53:08Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 22ms"}
+{"timestamp": "2025-03-14T08:53:34Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 63ms"}
+{"timestamp": "2025-03-14T08:53:57Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 81ms"}
+{"timestamp": "2025-03-14T08:54:25Z", "level": "info", "service": "shop-api", "message": "GET /health 200 49ms"}
+{"timestamp": "2025-03-14T08:54:52Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 61ms"}
+{"timestamp": "2025-03-14T08:55:15Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 32ms"}
+{"timestamp": "2025-03-14T08:55:43Z", "level": "info", "service": "shop-api", "message": "GET /health 200 18ms"}
+{"timestamp": "2025-03-14T08:56:06Z", "level": "info", "service": "shop-api", "message": "GET /health 200 53ms"}
+{"timestamp": "2025-03-14T08:56:28Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 19ms"}
+{"timestamp": "2025-03-14T08:56:51Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 64ms"}
+{"timestamp": "2025-03-14T08:57:18Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 56ms"}
+{"timestamp": "2025-03-14T08:57:45Z", "level": "info", "service": "shop-api", "message": "GET /health 200 69ms"}
+{"timestamp": "2025-03-14T08:58:10Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 26ms"}
+{"timestamp": "2025-03-14T08:58:38Z", "level": "info", "service": "shop-api", "message": "GET /health 200 56ms"}
+{"timestamp": "2025-03-14T08:59:02Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 73ms"}
+{"timestamp": "2025-03-14T08:59:25Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 79ms"}
+{"timestamp": "2025-03-14T08:59:49Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 70ms"}
+{"timestamp": "2025-03-14T09:00:17Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 59ms"}
+{"timestamp": "2025-03-14T09:00:40Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 53ms"}
+{"timestamp": "2025-03-14T09:01:02Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 51ms"}
+{"timestamp": "2025-03-14T09:01:29Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 58ms"}
+{"timestamp": "2025-03-14T09:01:57Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 29ms"}
+{"timestamp": "2025-03-14T09:02:21Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 81ms"}
+{"timestamp": "2025-03-14T09:02:48Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 19ms"}
+{"timestamp": "2025-03-14T09:03:11Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 29ms"}
+{"timestamp": "2025-03-14T09:03:39Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 32ms"}
+{"timestamp": "2025-03-14T09:04:03Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 90ms"}
+{"timestamp": "2025-03-14T09:04:26Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 40ms"}
+{"timestamp": "2025-03-14T09:04:53Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 41ms"}
+{"timestamp": "2025-03-14T09:05:17Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 59ms"}
+{"timestamp": "2025-03-14T09:05:44Z", "level": "info", "service": "shop-api", "message": "GET /health 200 64ms"}
+{"timestamp": "2025-03-14T09:06:07Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 45ms"}
+{"timestamp": "2025-03-14T09:06:29Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 25ms"}
+{"timestamp": "2025-03-14T09:06:53Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 31ms"}
+{"timestamp": "2025-03-14T09:07:21Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 68ms"}
+{"timestamp": "2025-03-14T09:07:47Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 87ms"}
+{"timestamp": "2025-03-14T09:08:12Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 22ms"}
+{"timestamp": "2025-03-14T09:08:34Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 37ms"}
+{"timestamp": "2025-03-14T09:08:58Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 64ms"}
+{"timestamp": "2025-03-14T09:09:21Z", "level": "info", "service": "shop-api", "message": "GET /health 200 62ms"}
+{"timestamp": "2025-03-14T09:09:47Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 46ms"}
+{"timestamp": "2025-03-14T09:10:11Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 86ms"}
+{"timestamp": "2025-03-14T09:10:33Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 42ms"}
+{"timestamp": "2025-03-14T09:11:00Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 87ms"}
+{"timestamp": "2025-03-14T09:11:22Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 68ms"}
+{"timestamp": "2025-03-14T09:11:47Z", "level": "info", "service": "shop-api", "message": "GET /health 200 77ms"}
+{"timestamp": "2025-03-14T09:12:09Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 35ms"}
+{"timestamp": "2025-03-14T09:12:36Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 45ms"}
+{"timestamp": "2025-03-14T09:13:00Z", "level": "info", "service": "shop-api", "message": "GET /health 200 89ms"}
+{"timestamp": "2025-03-14T09:13:22Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 38ms"}
+{"timestamp": "2025-03-14T09:13:48Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 41ms"}
+{"timestamp": "2025-03-14T09:14:11Z", "level": "info", "service": "shop-api", "message": "GET /health 200 60ms"}
+{"timestamp": "2025-03-14T09:14:38Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 66ms"}
+{"timestamp": "2025-03-14T09:15:06Z", "level": "info", "service": "shop-api", "message": "GET /health 200 35ms"}
+{"timestamp": "2025-03-14T09:15:29Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 54ms"}
+{"timestamp": "2025-03-14T09:15:56Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 87ms"}
+{"timestamp": "2025-03-14T09:16:19Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 87ms"}
+{"timestamp": "2025-03-14T09:16:45Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 51ms"}
+{"timestamp": "2025-03-14T09:17:11Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 87ms"}
+{"timestamp": "2025-03-14T09:17:37Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 81ms"}
+{"timestamp": "2025-03-14T09:17:59Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 43ms"}
+{"timestamp": "2025-03-14T09:18:22Z", "level": "info", "service": "shop-api", "message": "GET /health 200 35ms"}
+{"timestamp": "2025-03-14T09:18:44Z", "level": "info", "service": "shop-api", "message": "GET /health 200 62ms"}
+{"timestamp": "2025-03-14T09:19:06Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 37ms"}
+{"timestamp": "2025-03-14T09:19:30Z", "level": "info", "service": "shop-api", "message": "GET /health 200 25ms"}
+{"timestamp": "2025-03-14T09:19:58Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 44ms"}
+{"timestamp": "2025-03-14T09:20:26Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 85ms"}
+{"timestamp": "2025-03-14T09:20:48Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 54ms"}
+{"timestamp": "2025-03-14T09:21:10Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 62ms"}
+{"timestamp": "2025-03-14T09:21:38Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 27ms"}
+{"timestamp": "2025-03-14T09:22:05Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 72ms"}
+{"timestamp": "2025-03-14T09:22:27Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 43ms"}
+{"timestamp": "2025-03-14T09:22:50Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 43ms"}
+{"timestamp": "2025-03-14T09:23:17Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 29ms"}
+{"timestamp": "2025-03-14T09:23:18Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T09:23:39Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 84ms"}
+{"timestamp": "2025-03-14T09:24:04Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 29ms"}
+{"timestamp": "2025-03-14T09:24:28Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 43ms"}
+{"timestamp": "2025-03-14T09:24:54Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 25ms"}
+{"timestamp": "2025-03-14T09:25:00Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:25:19Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 31ms"}
+{"timestamp": "2025-03-14T09:25:45Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 83ms"}
+{"timestamp": "2025-03-14T09:26:09Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 33ms"}
+{"timestamp": "2025-03-14T09:26:35Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 18ms"}
+{"timestamp": "2025-03-14T09:27:03Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 87ms"}
+{"timestamp": "2025-03-14T09:27:03Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:27:31Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 63ms"}
+{"timestamp": "2025-03-14T09:27:54Z", "level": "info", "service": "shop-api", "message": "GET /health 200 64ms"}
+{"timestamp": "2025-03-14T09:28:17Z", "level": "info", "service": "shop-api", "message": "GET /health 200 75ms"}
+{"timestamp": "2025-03-14T09:28:42Z", "level": "info", "service": "shop-api", "message": "GET /health 200 87ms"}
+{"timestamp": "2025-03-14T09:29:04Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:29:08Z", "level": "info", "service": "shop-api", "message": "GET /health 200 42ms"}
+{"timestamp": "2025-03-14T09:29:34Z", "level": "info", "service": "shop-api", "message": "GET /health 200 75ms"}
+{"timestamp": "2025-03-14T09:29:57Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 38ms"}
+{"timestamp": "2025-03-14T09:30:21Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 44ms"}
+{"timestamp": "2025-03-14T09:30:47Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 52ms"}
+{"timestamp": "2025-03-14T09:31:06Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:31:14Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 58ms"}
+{"timestamp": "2025-03-14T09:31:37Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 42ms"}
+{"timestamp": "2025-03-14T09:31:59Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 22ms"}
+{"timestamp": "2025-03-14T09:32:21Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 89ms"}
+{"timestamp": "2025-03-14T09:32:44Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 68ms"}
+{"timestamp": "2025-03-14T09:33:06Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:33:11Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 73ms"}
+{"timestamp": "2025-03-14T09:33:33Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 23ms"}
+{"timestamp": "2025-03-14T09:33:55Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 18ms"}
+{"timestamp": "2025-03-14T09:34:18Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 23ms"}
+{"timestamp": "2025-03-14T09:34:42Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 83ms"}
+{"timestamp": "2025-03-14T09:35:06Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:35:09Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 18ms"}
+{"timestamp": "2025-03-14T09:35:31Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 45ms"}
+{"timestamp": "2025-03-14T09:35:57Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 88ms"}
+{"timestamp": "2025-03-14T09:36:22Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 29ms"}
+{"timestamp": "2025-03-14T09:36:48Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 21ms"}
+{"timestamp": "2025-03-14T09:37:02Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:37:10Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 34ms"}
+{"timestamp": "2025-03-14T09:37:37Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 70ms"}
+{"timestamp": "2025-03-14T09:38:00Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:38:00Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:38:04Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 68ms"}
+{"timestamp": "2025-03-14T09:38:31Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 61ms"}
+{"timestamp": "2025-03-14T09:38:42Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:38:54Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:38:57Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 80ms"}
+{"timestamp": "2025-03-14T09:39:04Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:39:24Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 47ms"}
+{"timestamp": "2025-03-14T09:39:26Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:39:47Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:39:50Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 72ms"}
+{"timestamp": "2025-03-14T09:40:04Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:40:14Z", "level": "info", "service": "shop-api", "message": "GET /health 200 22ms"}
+{"timestamp": "2025-03-14T09:40:40Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:40:42Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 41ms"}
+{"timestamp": "2025-03-14T09:40:43Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:41:05Z", "level": "info", "service": "shop-api", "message": "GET /health 200 63ms"}
+{"timestamp": "2025-03-14T09:41:06Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:41:26Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:41:27Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:41:30Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 86ms"}
+{"timestamp": "2025-03-14T09:41:52Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 19ms"}
+{"timestamp": "2025-03-14T09:42:09Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:42:17Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 78ms"}
+{"timestamp": "2025-03-14T09:42:17Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:42:44Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 43ms"}
+{"timestamp": "2025-03-14T09:42:49Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:43:05Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:43:08Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 51ms"}
+{"timestamp": "2025-03-14T09:43:08Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:43:31Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:43:34Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 35ms"}
+{"timestamp": "2025-03-14T09:43:59Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 62ms"}
+{"timestamp": "2025-03-14T09:44:02Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:44:11Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:44:27Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 73ms"}
+{"timestamp": "2025-03-14T09:44:49Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:44:52Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:44:53Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 86ms"}
+{"timestamp": "2025-03-14T09:45:04Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:45:15Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 57ms"}
+{"timestamp": "2025-03-14T09:45:34Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:45:37Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 61ms"}
+{"timestamp": "2025-03-14T09:45:39Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:46:05Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 75ms"}
+{"timestamp": "2025-03-14T09:46:13Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:46:25Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:46:29Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 26ms"}
+{"timestamp": "2025-03-14T09:46:49Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:46:51Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 46ms"}
+{"timestamp": "2025-03-14T09:47:01Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:47:13Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:47:17Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 87ms"}
+{"timestamp": "2025-03-14T09:47:25Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:47:40Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 18ms"}
+{"timestamp": "2025-03-14T09:48:05Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:48:06Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 46ms"}
+{"timestamp": "2025-03-14T09:48:09Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:48:32Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 59ms"}
+{"timestamp": "2025-03-14T09:48:48Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:48:57Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:48:58Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 34ms"}
+{"timestamp": "2025-03-14T09:48:59Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:49:22Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 50ms"}
+{"timestamp": "2025-03-14T09:49:24Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:49:44Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 25ms"}
+{"timestamp": "2025-03-14T09:49:47Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:50:08Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:50:09Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 44ms"}
+{"timestamp": "2025-03-14T09:50:31Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 67ms"}
+{"timestamp": "2025-03-14T09:50:39Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:50:51Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:50:59Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 36ms"}
+{"timestamp": "2025-03-14T09:51:02Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:51:27Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 72ms"}
+{"timestamp": "2025-03-14T09:51:32Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:51:32Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:51:52Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 39ms"}
+{"timestamp": "2025-03-14T09:52:12Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:52:15Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 86ms"}
+{"timestamp": "2025-03-14T09:52:20Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:52:41Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 74ms"}
+{"timestamp": "2025-03-14T09:52:48Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:53:01Z", "level": "warn", "service": "shop-api", "message": "High memory usage: 91% of container limit"}
+{"timestamp": "2025-03-14T09:53:06Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:53:07Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 49ms"}
+{"timestamp": "2025-03-14T09:53:26Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:53:31Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 18ms"}
+{"timestamp": "2025-03-14T09:53:57Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:53:58Z", "level": "info", "service": "shop-api", "message": "GET /health 200 60ms"}
+{"timestamp": "2025-03-14T09:54:07Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:54:22Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 38ms"}
+{"timestamp": "2025-03-14T09:54:43Z", "level": "error", "service": "shop-api", "message": "Error: Worker restarted after out-of-memory kill"}
+{"timestamp": "2025-03-14T09:54:45Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 67ms"}
+{"timestamp": "2025-03-14T09:54:46Z", "level": "fatal", "service": "shop-api", "message": "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory"}
+{"timestamp": "2025-03-14T09:55:08Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 42ms"}
+{"timestamp": "2025-03-14T09:55:30Z", "level": "info", "service": "shop-api", "message": "GET /health 200 27ms"}
+{"timestamp": "2025-03-14T09:55:52Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 82ms"}
+{"timestamp": "2025-03-14T09:56:14Z", "level": "info", "service": "shop-api", "message": "GET /health 200 18ms"}
+{"timestamp": "2025-03-14T09:56:42Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 42ms"}
+{"timestamp": "2025-03-14T09:57:06Z", "level": "info", "service": "shop-api", "message": "GET /health 200 69ms"}
+{"timestamp": "2025-03-14T09:57:30Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 31ms"}
+{"timestamp": "2025-03-14T09:57:56Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 80ms"}
+{"timestamp": "2025-03-14T09:58:23Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 42ms"}
+{"timestamp": "2025-03-14T09:58:48Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 39ms"}
+{"timestamp": "2025-03-14T09:59:11Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 22ms"}
+{"timestamp": "2025-03-14T09:59:34Z", "level": "info", "service": "shop-api", "message": "GET /health 200 77ms"}
+{"timestamp": "2025-03-14T09:59:58Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 39ms"}

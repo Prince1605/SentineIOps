@@ -1,0 +1,369 @@
+{"timestamp": "2025-03-14T08:00:00Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 65ms"}
+{"timestamp": "2025-03-14T08:00:23Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 23ms"}
+{"timestamp": "2025-03-14T08:00:46Z", "level": "info", "service": "shop-api", "message": "GET /health 200 44ms"}
+{"timestamp": "2025-03-14T08:01:08Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 80ms"}
+{"timestamp": "2025-03-14T08:01:33Z", "level": "info", "service": "shop-api", "message": "GET /health 200 42ms"}
+{"timestamp": "2025-03-14T08:01:58Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 80ms"}
+{"timestamp": "2025-03-14T08:02:00Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:02:20Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 84ms"}
+{"timestamp": "2025-03-14T08:02:45Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 51ms"}
+{"timestamp": "2025-03-14T08:03:13Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 67ms"}
+{"timestamp": "2025-03-14T08:03:16Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:03:38Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 25ms"}
+{"timestamp": "2025-03-14T08:04:05Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 81ms"}
+{"timestamp": "2025-03-14T08:04:31Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 36ms"}
+{"timestamp": "2025-03-14T08:04:57Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 80ms"}
+{"timestamp": "2025-03-14T08:05:19Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:05:20Z", "level": "info", "service": "shop-api", "message": "GET /health 200 76ms"}
+{"timestamp": "2025-03-14T08:05:45Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 89ms"}
+{"timestamp": "2025-03-14T08:06:10Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 38ms"}
+{"timestamp": "2025-03-14T08:06:32Z", "level": "info", "service": "shop-api", "message": "GET /health 200 58ms"}
+{"timestamp": "2025-03-14T08:06:37Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:06:59Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 82ms"}
+{"timestamp": "2025-03-14T08:07:23Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 63ms"}
+{"timestamp": "2025-03-14T08:07:49Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 82ms"}
+{"timestamp": "2025-03-14T08:08:09Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:08:15Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 62ms"}
+{"timestamp": "2025-03-14T08:08:37Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 61ms"}
+{"timestamp": "2025-03-14T08:08:59Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 50ms"}
+{"timestamp": "2025-03-14T08:09:27Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 40ms"}
+{"timestamp": "2025-03-14T08:09:49Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 21ms"}
+{"timestamp": "2025-03-14T08:10:06Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:10:17Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 56ms"}
+{"timestamp": "2025-03-14T08:10:45Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 61ms"}
+{"timestamp": "2025-03-14T08:11:11Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 47ms"}
+{"timestamp": "2025-03-14T08:11:37Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 70ms"}
+{"timestamp": "2025-03-14T08:11:44Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:12:03Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 54ms"}
+{"timestamp": "2025-03-14T08:12:25Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 31ms"}
+{"timestamp": "2025-03-14T08:12:51Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 37ms"}
+{"timestamp": "2025-03-14T08:13:01Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:13:17Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 37ms"}
+{"timestamp": "2025-03-14T08:13:39Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 20ms"}
+{"timestamp": "2025-03-14T08:14:03Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 33ms"}
+{"timestamp": "2025-03-14T08:14:27Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 64ms"}
+{"timestamp": "2025-03-14T08:14:28Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T08:14:38Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:14:55Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 44ms"}
+{"timestamp": "2025-03-14T08:15:21Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 40ms"}
+{"timestamp": "2025-03-14T08:15:46Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 33ms"}
+{"timestamp": "2025-03-14T08:16:05Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:16:12Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 81ms"}
+{"timestamp": "2025-03-14T08:16:40Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 66ms"}
+{"timestamp": "2025-03-14T08:17:06Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 34ms"}
+{"timestamp": "2025-03-14T08:17:21Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:17:32Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 78ms"}
+{"timestamp": "2025-03-14T08:18:00Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 76ms"}
+{"timestamp": "2025-03-14T08:18:23Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 75ms"}
+{"timestamp": "2025-03-14T08:18:33Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:18:46Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 20ms"}
+{"timestamp": "2025-03-14T08:19:14Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 85ms"}
+{"timestamp": "2025-03-14T08:19:41Z", "level": "info", "service": "shop-api", "message": "GET /health 200 82ms"}
+{"timestamp": "2025-03-14T08:19:47Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:20:07Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 82ms"}
+{"timestamp": "2025-03-14T08:20:33Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 84ms"}
+{"timestamp": "2025-03-14T08:20:55Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 55ms"}
+{"timestamp": "2025-03-14T08:21:15Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:21:22Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 69ms"}
+{"timestamp": "2025-03-14T08:21:46Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 88ms"}
+{"timestamp": "2025-03-14T08:22:13Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 59ms"}
+{"timestamp": "2025-03-14T08:22:40Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 55ms"}
+{"timestamp": "2025-03-14T08:23:02Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 80ms"}
+{"timestamp": "2025-03-14T08:23:05Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:23:28Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 44ms"}
+{"timestamp": "2025-03-14T08:23:54Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 85ms"}
+{"timestamp": "2025-03-14T08:24:21Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 64ms"}
+{"timestamp": "2025-03-14T08:24:44Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 85ms"}
+{"timestamp": "2025-03-14T08:25:06Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 38ms"}
+{"timestamp": "2025-03-14T08:25:06Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:25:33Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 71ms"}
+{"timestamp": "2025-03-14T08:25:59Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 55ms"}
+{"timestamp": "2025-03-14T08:26:27Z", "level": "info", "service": "shop-api", "message": "GET /health 200 52ms"}
+{"timestamp": "2025-03-14T08:26:54Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 49ms"}
+{"timestamp": "2025-03-14T08:27:12Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:27:17Z", "level": "info", "service": "shop-api", "message": "GET /health 200 76ms"}
+{"timestamp": "2025-03-14T08:27:45Z", "level": "info", "service": "shop-api", "message": "GET /health 200 85ms"}
+{"timestamp": "2025-03-14T08:28:09Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 31ms"}
+{"timestamp": "2025-03-14T08:28:34Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 39ms"}
+{"timestamp": "2025-03-14T08:28:59Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 35ms"}
+{"timestamp": "2025-03-14T08:29:18Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:29:22Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 29ms"}
+{"timestamp": "2025-03-14T08:29:47Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 90ms"}
+{"timestamp": "2025-03-14T08:30:13Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 26ms"}
+{"timestamp": "2025-03-14T08:30:35Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 35ms"}
+{"timestamp": "2025-03-14T08:30:39Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:30:59Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 47ms"}
+{"timestamp": "2025-03-14T08:31:25Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 46ms"}
+{"timestamp": "2025-03-14T08:31:49Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 26ms"}
+{"timestamp": "2025-03-14T08:32:11Z", "level": "info", "service": "shop-api", "message": "GET /health 200 62ms"}
+{"timestamp": "2025-03-14T08:32:34Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 67ms"}
+{"timestamp": "2025-03-14T08:32:38Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:33:01Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 30ms"}
+{"timestamp": "2025-03-14T08:33:23Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 40ms"}
+{"timestamp": "2025-03-14T08:33:46Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 24ms"}
+{"timestamp": "2025-03-14T08:34:14Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 39ms"}
+{"timestamp": "2025-03-14T08:34:38Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 49ms"}
+{"timestamp": "2025-03-14T08:34:45Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:35:03Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 90ms"}
+{"timestamp": "2025-03-14T08:35:25Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 34ms"}
+{"timestamp": "2025-03-14T08:35:48Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 40ms"}
+{"timestamp": "2025-03-14T08:36:16Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 25ms"}
+{"timestamp": "2025-03-14T08:36:21Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:36:41Z", "level": "info", "service": "shop-api", "message": "GET /health 200 54ms"}
+{"timestamp": "2025-03-14T08:37:06Z", "level": "info", "service": "shop-api", "message": "GET /health 200 65ms"}
+{"timestamp": "2025-03-14T08:37:33Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 64ms"}
+{"timestamp": "2025-03-14T08:37:51Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:38:01Z", "level": "info", "service": "shop-api", "message": "GET /health 200 41ms"}
+{"timestamp": "2025-03-14T08:38:28Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 34ms"}
+{"timestamp": "2025-03-14T08:38:52Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 82ms"}
+{"timestamp": "2025-03-14T08:39:04Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:39:18Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 45ms"}
+{"timestamp": "2025-03-14T08:39:43Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 80ms"}
+{"timestamp": "2025-03-14T08:40:05Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 68ms"}
+{"timestamp": "2025-03-14T08:40:33Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 82ms"}
+{"timestamp": "2025-03-14T08:40:40Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:40:57Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 21ms"}
+{"timestamp": "2025-03-14T08:41:20Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 28ms"}
+{"timestamp": "2025-03-14T08:41:45Z", "level": "info", "service": "shop-api", "message": "GET /health 200 34ms"}
+{"timestamp": "2025-03-14T08:42:11Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:42:13Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 90ms"}
+{"timestamp": "2025-03-14T08:42:35Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 82ms"}
+{"timestamp": "2025-03-14T08:43:01Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 63ms"}
+{"timestamp": "2025-03-14T08:43:23Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:43:25Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 79ms"}
+{"timestamp": "2025-03-14T08:43:52Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 79ms"}
+{"timestamp": "2025-03-14T08:44:16Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 72ms"}
+{"timestamp": "2025-03-14T08:44:43Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 36ms"}
+{"timestamp": "2025-03-14T08:45:05Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:45:10Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 25ms"}
+{"timestamp": "2025-03-14T08:45:33Z", "level": "info", "service": "shop-api", "message": "GET /health 200 64ms"}
+{"timestamp": "2025-03-14T08:45:58Z", "level": "info", "service": "shop-api", "message": "GET /health 200 40ms"}
+{"timestamp": "2025-03-14T08:46:15Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:46:25Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 20ms"}
+{"timestamp": "2025-03-14T08:46:52Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 51ms"}
+{"timestamp": "2025-03-14T08:47:16Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 69ms"}
+{"timestamp": "2025-03-14T08:47:41Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 81ms"}
+{"timestamp": "2025-03-14T08:48:01Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:48:06Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 35ms"}
+{"timestamp": "2025-03-14T08:48:33Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 64ms"}
+{"timestamp": "2025-03-14T08:49:00Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 64ms"}
+{"timestamp": "2025-03-14T08:49:19Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:49:25Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 87ms"}
+{"timestamp": "2025-03-14T08:49:51Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 36ms"}
+{"timestamp": "2025-03-14T08:50:13Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 88ms"}
+{"timestamp": "2025-03-14T08:50:41Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 45ms"}
+{"timestamp": "2025-03-14T08:51:06Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 43ms"}
+{"timestamp": "2025-03-14T08:51:25Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:51:28Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 74ms"}
+{"timestamp": "2025-03-14T08:51:51Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 58ms"}
+{"timestamp": "2025-03-14T08:52:13Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 34ms"}
+{"timestamp": "2025-03-14T08:52:40Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 19ms"}
+{"timestamp": "2025-03-14T08:53:03Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 58ms"}
+{"timestamp": "2025-03-14T08:53:05Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:53:28Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 18ms"}
+{"timestamp": "2025-03-14T08:53:55Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 84ms"}
+{"timestamp": "2025-03-14T08:54:20Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 32ms"}
+{"timestamp": "2025-03-14T08:54:43Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 36ms"}
+{"timestamp": "2025-03-14T08:54:55Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:55:11Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 73ms"}
+{"timestamp": "2025-03-14T08:55:35Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 43ms"}
+{"timestamp": "2025-03-14T08:55:59Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 80ms"}
+{"timestamp": "2025-03-14T08:56:22Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 25ms"}
+{"timestamp": "2025-03-14T08:56:49Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 51ms"}
+{"timestamp": "2025-03-14T08:56:57Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:57:13Z", "level": "info", "service": "shop-api", "message": "GET /health 200 20ms"}
+{"timestamp": "2025-03-14T08:57:36Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 42ms"}
+{"timestamp": "2025-03-14T08:58:04Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 37ms"}
+{"timestamp": "2025-03-14T08:58:15Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T08:58:28Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 28ms"}
+{"timestamp": "2025-03-14T08:58:54Z", "level": "info", "service": "shop-api", "message": "GET /health 200 81ms"}
+{"timestamp": "2025-03-14T08:59:22Z", "level": "info", "service": "shop-api", "message": "GET /health 200 64ms"}
+{"timestamp": "2025-03-14T08:59:48Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 78ms"}
+{"timestamp": "2025-03-14T09:00:11Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:00:14Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 38ms"}
+{"timestamp": "2025-03-14T09:00:37Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 43ms"}
+{"timestamp": "2025-03-14T09:01:00Z", "level": "info", "service": "shop-api", "message": "GET /health 200 52ms"}
+{"timestamp": "2025-03-14T09:01:24Z", "level": "info", "service": "shop-api", "message": "GET /health 200 36ms"}
+{"timestamp": "2025-03-14T09:01:51Z", "level": "info", "service": "shop-api", "message": "GET /health 200 68ms"}
+{"timestamp": "2025-03-14T09:02:03Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:02:15Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 63ms"}
+{"timestamp": "2025-03-14T09:02:37Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 67ms"}
+{"timestamp": "2025-03-14T09:03:04Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 70ms"}
+{"timestamp": "2025-03-14T09:03:29Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 88ms"}
+{"timestamp": "2025-03-14T09:03:41Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:03:57Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 20ms"}
+{"timestamp": "2025-03-14T09:04:24Z", "level": "info", "service": "shop-api", "message": "GET /health 200 82ms"}
+{"timestamp": "2025-03-14T09:04:51Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 31ms"}
+{"timestamp": "2025-03-14T09:04:59Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:05:13Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 74ms"}
+{"timestamp": "2025-03-14T09:05:39Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 43ms"}
+{"timestamp": "2025-03-14T09:06:01Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 60ms"}
+{"timestamp": "2025-03-14T09:06:25Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:06:28Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 80ms"}
+{"timestamp": "2025-03-14T09:06:53Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 25ms"}
+{"timestamp": "2025-03-14T09:07:18Z", "level": "info", "service": "shop-api", "message": "GET /health 200 49ms"}
+{"timestamp": "2025-03-14T09:07:44Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 83ms"}
+{"timestamp": "2025-03-14T09:08:05Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:08:11Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 75ms"}
+{"timestamp": "2025-03-14T09:08:39Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 33ms"}
+{"timestamp": "2025-03-14T09:09:05Z", "level": "info", "service": "shop-api", "message": "GET /health 200 39ms"}
+{"timestamp": "2025-03-14T09:09:32Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 90ms"}
+{"timestamp": "2025-03-14T09:09:48Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:09:57Z", "level": "info", "service": "shop-api", "message": "GET /health 200 32ms"}
+{"timestamp": "2025-03-14T09:10:20Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 38ms"}
+{"timestamp": "2025-03-14T09:10:44Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 85ms"}
+{"timestamp": "2025-03-14T09:11:09Z", "level": "info", "service": "shop-api", "message": "GET /health 200 53ms"}
+{"timestamp": "2025-03-14T09:11:32Z", "level": "info", "service": "shop-api", "message": "GET /health 200 78ms"}
+{"timestamp": "2025-03-14T09:11:45Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:11:59Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 79ms"}
+{"timestamp": "2025-03-14T09:12:26Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 55ms"}
+{"timestamp": "2025-03-14T09:12:51Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 88ms"}
+{"timestamp": "2025-03-14T09:13:14Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 59ms"}
+{"timestamp": "2025-03-14T09:13:41Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 74ms"}
+{"timestamp": "2025-03-14T09:13:53Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:14:06Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 84ms"}
+{"timestamp": "2025-03-14T09:14:28Z", "level": "info", "service": "shop-api", "message": "GET /health 200 84ms"}
+{"timestamp": "2025-03-14T09:14:50Z", "level": "info", "service": "shop-api", "message": "GET /health 200 30ms"}
+{"timestamp": "2025-03-14T09:15:14Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 60ms"}
+{"timestamp": "2025-03-14T09:15:27Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:15:36Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 80ms"}
+{"timestamp": "2025-03-14T09:16:01Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 34ms"}
+{"timestamp": "2025-03-14T09:16:24Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 75ms"}
+{"timestamp": "2025-03-14T09:16:51Z", "level": "info", "service": "shop-api", "message": "GET /health 200 72ms"}
+{"timestamp": "2025-03-14T09:16:54Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:17:19Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 78ms"}
+{"timestamp": "2025-03-14T09:17:46Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 34ms"}
+{"timestamp": "2025-03-14T09:18:13Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 48ms"}
+{"timestamp": "2025-03-14T09:18:24Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:18:37Z", "level": "info", "service": "shop-api", "message": "GET /health 200 89ms"}
+{"timestamp": "2025-03-14T09:19:05Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 45ms"}
+{"timestamp": "2025-03-14T09:19:27Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 64ms"}
+{"timestamp": "2025-03-14T09:19:50Z", "level": "info", "service": "shop-api", "message": "GET /health 200 58ms"}
+{"timestamp": "2025-03-14T09:20:18Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 56ms"}
+{"timestamp": "2025-03-14T09:20:26Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:20:43Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 31ms"}
+{"timestamp": "2025-03-14T09:21:06Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 38ms"}
+{"timestamp": "2025-03-14T09:21:31Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 87ms"}
+{"timestamp": "2025-03-14T09:21:56Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 27ms"}
+{"timestamp": "2025-03-14T09:21:56Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:22:21Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 60ms"}
+{"timestamp": "2025-03-14T09:22:44Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 23ms"}
+{"timestamp": "2025-03-14T09:23:10Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 20ms"}
+{"timestamp": "2025-03-14T09:23:36Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 72ms"}
+{"timestamp": "2025-03-14T09:23:37Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T09:23:43Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:24:00Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 23ms"}
+{"timestamp": "2025-03-14T09:24:23Z", "level": "info", "service": "shop-api", "message": "GET /health 200 26ms"}
+{"timestamp": "2025-03-14T09:24:45Z", "level": "info", "service": "shop-api", "message": "GET /health 200 20ms"}
+{"timestamp": "2025-03-14T09:25:07Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 35ms"}
+{"timestamp": "2025-03-14T09:25:11Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:25:31Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 82ms"}
+{"timestamp": "2025-03-14T09:25:55Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 48ms"}
+{"timestamp": "2025-03-14T09:26:23Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 83ms"}
+{"timestamp": "2025-03-14T09:26:42Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:26:45Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 21ms"}
+{"timestamp": "2025-03-14T09:27:07Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 58ms"}
+{"timestamp": "2025-03-14T09:27:31Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 25ms"}
+{"timestamp": "2025-03-14T09:27:53Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:27:55Z", "level": "info", "service": "shop-api", "message": "GET /health 200 66ms"}
+{"timestamp": "2025-03-14T09:28:18Z", "level": "info", "service": "shop-api", "message": "GET /health 200 59ms"}
+{"timestamp": "2025-03-14T09:28:46Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 38ms"}
+{"timestamp": "2025-03-14T09:29:10Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 85ms"}
+{"timestamp": "2025-03-14T09:29:16Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:29:36Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 88ms"}
+{"timestamp": "2025-03-14T09:30:02Z", "level": "info", "service": "shop-api", "message": "GET /health 200 44ms"}
+{"timestamp": "2025-03-14T09:30:29Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 84ms"}
+{"timestamp": "2025-03-14T09:30:52Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 52ms"}
+{"timestamp": "2025-03-14T09:31:12Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:31:19Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 62ms"}
+{"timestamp": "2025-03-14T09:31:46Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 35ms"}
+{"timestamp": "2025-03-14T09:32:11Z", "level": "info", "service": "shop-api", "message": "GET /health 200 47ms"}
+{"timestamp": "2025-03-14T09:32:32Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:32:38Z", "level": "info", "service": "shop-api", "message": "GET /health 200 58ms"}
+{"timestamp": "2025-03-14T09:33:04Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 18ms"}
+{"timestamp": "2025-03-14T09:33:28Z", "level": "info", "service": "shop-api", "message": "GET /health 200 32ms"}
+{"timestamp": "2025-03-14T09:33:50Z", "level": "info", "service": "shop-api", "message": "GET /health 200 77ms"}
+{"timestamp": "2025-03-14T09:34:07Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:34:17Z", "level": "info", "service": "shop-api", "message": "GET /health 200 85ms"}
+{"timestamp": "2025-03-14T09:34:39Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 34ms"}
+{"timestamp": "2025-03-14T09:35:05Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 60ms"}
+{"timestamp": "2025-03-14T09:35:31Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 66ms"}
+{"timestamp": "2025-03-14T09:35:36Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:35:54Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 76ms"}
+{"timestamp": "2025-03-14T09:36:19Z", "level": "info", "service": "shop-api", "message": "GET /health 200 72ms"}
+{"timestamp": "2025-03-14T09:36:46Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 67ms"}
+{"timestamp": "2025-03-14T09:36:57Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:37:11Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 87ms"}
+{"timestamp": "2025-03-14T09:37:38Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 86ms"}
+{"timestamp": "2025-03-14T09:38:06Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 47ms"}
+{"timestamp": "2025-03-14T09:38:12Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:38:31Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 58ms"}
+{"timestamp": "2025-03-14T09:38:57Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 82ms"}
+{"timestamp": "2025-03-14T09:38:58Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T09:39:21Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 71ms"}
+{"timestamp": "2025-03-14T09:39:41Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:39:45Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 60ms"}
+{"timestamp": "2025-03-14T09:40:11Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 40ms"}
+{"timestamp": "2025-03-14T09:40:34Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 47ms"}
+{"timestamp": "2025-03-14T09:40:56Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 84ms"}
+{"timestamp": "2025-03-14T09:41:10Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:41:18Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 51ms"}
+{"timestamp": "2025-03-14T09:41:41Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 28ms"}
+{"timestamp": "2025-03-14T09:42:03Z", "level": "info", "service": "shop-api", "message": "GET /health 200 83ms"}
+{"timestamp": "2025-03-14T09:42:22Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:42:31Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 34ms"}
+{"timestamp": "2025-03-14T09:42:53Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 62ms"}
+{"timestamp": "2025-03-14T09:43:20Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 35ms"}
+{"timestamp": "2025-03-14T09:43:42Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:43:47Z", "level": "info", "service": "shop-api", "message": "GET /health 200 25ms"}
+{"timestamp": "2025-03-14T09:44:14Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 69ms"}
+{"timestamp": "2025-03-14T09:44:15Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T09:44:39Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 65ms"}
+{"timestamp": "2025-03-14T09:45:06Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 64ms"}
+{"timestamp": "2025-03-14T09:45:22Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:45:31Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 56ms"}
+{"timestamp": "2025-03-14T09:45:56Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 52ms"}
+{"timestamp": "2025-03-14T09:46:18Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 46ms"}
+{"timestamp": "2025-03-14T09:46:45Z", "level": "info", "service": "shop-api", "message": "GET /health 200 69ms"}
+{"timestamp": "2025-03-14T09:46:48Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:47:09Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 57ms"}
+{"timestamp": "2025-03-14T09:47:33Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 25ms"}
+{"timestamp": "2025-03-14T09:47:34Z", "level": "warn", "service": "shop-api", "message": "Cache miss ratio above 40%"}
+{"timestamp": "2025-03-14T09:47:58Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 42ms"}
+{"timestamp": "2025-03-14T09:48:20Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 78ms"}
+{"timestamp": "2025-03-14T09:48:35Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:48:46Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 41ms"}
+{"timestamp": "2025-03-14T09:49:11Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 21ms"}
+{"timestamp": "2025-03-14T09:49:35Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 88ms"}
+{"timestamp": "2025-03-14T09:49:53Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:49:57Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 65ms"}
+{"timestamp": "2025-03-14T09:50:21Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 86ms"}
+{"timestamp": "2025-03-14T09:50:43Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 47ms"}
+{"timestamp": "2025-03-14T09:51:05Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 73ms"}
+{"timestamp": "2025-03-14T09:51:29Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 32ms"}
+{"timestamp": "2025-03-14T09:51:42Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:51:57Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 71ms"}
+{"timestamp": "2025-03-14T09:52:25Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 80ms"}
+{"timestamp": "2025-03-14T09:52:52Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 83ms"}
+{"timestamp": "2025-03-14T09:53:17Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 66ms"}
+{"timestamp": "2025-03-14T09:53:31Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:53:41Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 78ms"}
+{"timestamp": "2025-03-14T09:54:08Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 27ms"}
+{"timestamp": "2025-03-14T09:54:35Z", "level": "info", "service": "shop-api", "message": "GET /health 200 24ms"}
+{"timestamp": "2025-03-14T09:54:57Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 31ms"}
+{"timestamp": "2025-03-14T09:55:09Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:55:20Z", "level": "info", "service": "shop-api", "message": "GET /health 200 81ms"}
+{"timestamp": "2025-03-14T09:55:43Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 54ms"}
+{"timestamp": "2025-03-14T09:56:07Z", "level": "info", "service": "shop-api", "message": "POST /api/cart 200 80ms"}
+{"timestamp": "2025-03-14T09:56:33Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 62ms"}
+{"timestamp": "2025-03-14T09:56:46Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:56:57Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 69ms"}
+{"timestamp": "2025-03-14T09:57:19Z", "level": "info", "service": "shop-api", "message": "GET /api/orders 200 20ms"}
+{"timestamp": "2025-03-14T09:57:42Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 88ms"}
+{"timestamp": "2025-03-14T09:58:05Z", "level": "info", "service": "shop-api", "message": "GET /api/cart 200 30ms"}
+{"timestamp": "2025-03-14T09:58:05Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}
+{"timestamp": "2025-03-14T09:58:29Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 75ms"}
+{"timestamp": "2025-03-14T09:58:52Z", "level": "info", "service": "shop-api", "message": "GET /health 200 49ms"}
+{"timestamp": "2025-03-14T09:59:16Z", "level": "info", "service": "shop-api", "message": "GET /api/products 200 71ms"}
+{"timestamp": "2025-03-14T09:59:39Z", "level": "info", "service": "shop-api", "message": "GET /health 200 18ms"}
+{"timestamp": "2025-03-14T09:59:55Z", "level": "error", "service": "shop-api", "message": "Internal Server Error"}

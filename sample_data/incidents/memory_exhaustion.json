@@ -1,0 +1,16 @@
+{
+  "id": "memory_exhaustion",
+  "title": "Memory exhaustion",
+  "description": "Node process restarts repeatedly with out-of-memory kills.",
+  "service": "shop-api",
+  "goal": "Our Node.js service keeps restarting since roughly 09:38 UTC. Investigate the cause and verify.",
+  "incident_time": "2025-03-14T09:45:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/memory_exhaustion.log",
+    "deployments": "deployments/memory_exhaustion.json",
+    "metrics": "metrics/memory_exhaustion.csv",
+    "database": "memory_exhaustion.sqlite",
+    "api": "/demo/memory_exhaustion/health"
+  }
+}

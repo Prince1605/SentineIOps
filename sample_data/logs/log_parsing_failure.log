@@ -1,0 +1,1984 @@
+2025-03-14T08:00:00Z|checkout|I|GET /health 200 28ms
+2025-03-14T08:00:24Z|checkout|I|GET /api/orders 200 18ms
+2025-03-14T08:00:50Z|checkout|I|GET /api/products 200 65ms
+2025-03-14T08:01:12Z|checkout|I|POST /api/cart 200 80ms
+2025-03-14T08:01:39Z|checkout|I|GET /api/products 200 86ms
+2025-03-14T08:02:01Z|checkout|I|GET /api/cart 200 90ms
+2025-03-14T08:02:29Z|checkout|I|POST /api/cart 200 29ms
+2025-03-14T08:02:53Z|checkout|I|GET /api/orders 200 64ms
+2025-03-14T08:03:21Z|checkout|I|POST /api/cart 200 74ms
+2025-03-14T08:03:49Z|checkout|I|GET /api/cart 200 55ms
+2025-03-14T08:04:11Z|checkout|I|GET /health 200 43ms
+2025-03-14T08:04:35Z|checkout|I|GET /api/products 200 42ms
+2025-03-14T08:05:02Z|checkout|I|GET /health 200 21ms
+2025-03-14T08:05:25Z|checkout|I|GET /health 200 73ms
+2025-03-14T08:05:51Z|checkout|I|GET /api/orders 200 29ms
+2025-03-14T08:06:18Z|checkout|I|GET /health 200 43ms
+2025-03-14T08:06:45Z|checkout|I|POST /api/cart 200 57ms
+2025-03-14T08:07:10Z|checkout|I|GET /api/products 200 46ms
+2025-03-14T08:07:33Z|checkout|I|GET /health 200 19ms
+2025-03-14T08:07:56Z|checkout|I|GET /api/orders 200 60ms
+2025-03-14T08:08:23Z|checkout|I|GET /health 200 57ms
+2025-03-14T08:08:49Z|checkout|I|GET /api/products 200 55ms
+2025-03-14T08:09:14Z|checkout|I|GET /api/orders 200 41ms
+2025-03-14T08:09:41Z|checkout|I|GET /api/products 200 30ms
+2025-03-14T08:10:04Z|checkout|I|GET /api/orders 200 75ms
+2025-03-14T08:10:32Z|checkout|I|GET /api/products 200 27ms
+2025-03-14T08:10:57Z|checkout|I|POST /api/cart 200 70ms
+2025-03-14T08:11:20Z|checkout|I|POST /api/cart 200 75ms
+2025-03-14T08:11:48Z|checkout|I|GET /api/cart 200 20ms
+2025-03-14T08:12:10Z|checkout|I|POST /api/cart 200 64ms
+2025-03-14T08:12:36Z|checkout|I|GET /api/products 200 60ms
+2025-03-14T08:13:00Z|checkout|I|GET /api/products 200 71ms
+2025-03-14T08:13:24Z|checkout|I|GET /health 200 78ms
+2025-03-14T08:13:49Z|checkout|I|GET /api/cart 200 66ms
+2025-03-14T08:14:16Z|checkout|I|GET /api/products 200 59ms
+2025-03-14T08:14:39Z|checkout|I|GET /health 200 66ms
+2025-03-14T08:15:03Z|checkout|I|POST /api/cart 200 68ms
+2025-03-14T08:15:30Z|checkout|I|GET /api/cart 200 55ms
+2025-03-14T08:15:56Z|checkout|I|GET /api/products 200 25ms
+2025-03-14T08:16:22Z|checkout|I|GET /health 200 32ms
+2025-03-14T08:16:46Z|checkout|I|POST /api/cart 200 81ms
+2025-03-14T08:17:08Z|checkout|I|GET /api/cart 200 37ms
+2025-03-14T08:17:34Z|checkout|I|GET /api/orders 200 72ms
+2025-03-14T08:18:02Z|checkout|I|GET /health 200 80ms
+2025-03-14T08:18:25Z|checkout|I|GET /api/orders 200 65ms
+2025-03-14T08:18:48Z|checkout|I|GET /api/cart 200 58ms
+2025-03-14T08:19:15Z|checkout|I|GET /api/orders 200 31ms
+2025-03-14T08:19:40Z|checkout|I|GET /api/products 200 26ms
+2025-03-14T08:20:07Z|checkout|I|GET /health 200 34ms
+2025-03-14T08:20:29Z|checkout|I|GET /api/cart 200 51ms
+2025-03-14T08:20:56Z|checkout|I|GET /api/products 200 81ms
+2025-03-14T08:21:24Z|checkout|I|GET /api/cart 200 42ms
+2025-03-14T08:21:49Z|checkout|I|GET /api/products 200 74ms
+2025-03-14T08:22:13Z|checkout|I|GET /api/products 200 26ms
+2025-03-14T08:22:37Z|checkout|I|POST /api/cart 200 54ms
+2025-03-14T08:22:59Z|checkout|I|GET /api/orders 200 82ms
+2025-03-14T08:23:23Z|checkout|I|POST /api/cart 200 78ms
+2025-03-14T08:23:47Z|checkout|I|GET /api/orders 200 28ms
+2025-03-14T08:24:13Z|checkout|I|GET /api/cart 200 86ms
+2025-03-14T08:24:40Z|checkout|I|GET /api/cart 200 61ms
+2025-03-14T08:25:02Z|checkout|I|GET /api/cart 200 73ms
+2025-03-14T08:25:24Z|checkout|I|GET /api/cart 200 32ms
+2025-03-14T08:25:47Z|checkout|I|GET /api/products 200 81ms
+2025-03-14T08:26:10Z|checkout|I|GET /api/orders 200 62ms
+2025-03-14T08:26:32Z|checkout|I|GET /api/cart 200 85ms
+2025-03-14T08:26:55Z|checkout|I|POST /api/cart 200 37ms
+2025-03-14T08:27:23Z|checkout|I|GET /api/products 200 46ms
+2025-03-14T08:27:50Z|checkout|I|GET /health 200 34ms
+2025-03-14T08:28:13Z|checkout|I|POST /api/cart 200 48ms
+2025-03-14T08:28:35Z|checkout|I|GET /health 200 67ms
+2025-03-14T08:28:59Z|checkout|I|GET /api/products 200 85ms
+2025-03-14T08:29:24Z|checkout|I|GET /health 200 88ms
+2025-03-14T08:29:47Z|checkout|I|GET /api/cart 200 87ms
+2025-03-14T08:30:11Z|checkout|I|POST /api/cart 200 41ms
+2025-03-14T08:30:34Z|checkout|I|GET /api/cart 200 67ms
+2025-03-14T08:30:56Z|checkout|I|GET /api/orders 200 78ms
+2025-03-14T08:31:18Z|checkout|I|GET /health 200 30ms
+2025-03-14T08:31:44Z|checkout|I|GET /api/orders 200 25ms
+2025-03-14T08:32:12Z|checkout|I|GET /api/products 200 46ms
+2025-03-14T08:32:39Z|checkout|I|POST /api/cart 200 29ms
+2025-03-14T08:33:06Z|checkout|I|GET /health 200 25ms
+2025-03-14T08:33:33Z|checkout|I|GET /api/products 200 33ms
+2025-03-14T08:34:00Z|checkout|I|GET /api/cart 200 24ms
+2025-03-14T08:34:22Z|checkout|I|GET /api/products 200 54ms
+2025-03-14T08:34:45Z|checkout|I|GET /api/cart 200 86ms
+2025-03-14T08:35:08Z|checkout|I|POST /api/cart 200 19ms
+2025-03-14T08:35:36Z|checkout|I|POST /api/cart 200 84ms
+2025-03-14T08:36:02Z|checkout|I|GET /api/orders 200 64ms
+2025-03-14T08:36:24Z|checkout|I|GET /api/cart 200 21ms
+2025-03-14T08:36:51Z|checkout|I|POST /api/cart 200 73ms
+2025-03-14T08:37:13Z|checkout|I|POST /api/cart 200 35ms
+2025-03-14T08:37:37Z|checkout|I|GET /api/orders 200 80ms
+2025-03-14T08:37:38Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T08:38:05Z|checkout|I|POST /api/cart 200 29ms
+2025-03-14T08:38:31Z|checkout|I|POST /api/cart 200 47ms
+2025-03-14T08:38:56Z|checkout|I|GET /health 200 41ms
+2025-03-14T08:39:23Z|checkout|I|GET /api/products 200 72ms
+2025-03-14T08:39:50Z|checkout|I|GET /api/products 200 52ms
+2025-03-14T08:40:14Z|checkout|I|GET /api/orders 200 42ms
+2025-03-14T08:40:36Z|checkout|I|GET /api/cart 200 31ms
+2025-03-14T08:41:04Z|checkout|I|GET /api/orders 200 83ms
+2025-03-14T08:41:27Z|checkout|I|GET /health 200 68ms
+2025-03-14T08:41:55Z|checkout|I|GET /health 200 87ms
+2025-03-14T08:42:20Z|checkout|I|GET /api/cart 200 67ms
+2025-03-14T08:42:45Z|checkout|I|GET /api/orders 200 61ms
+2025-03-14T08:43:09Z|checkout|I|GET /api/cart 200 54ms
+2025-03-14T08:43:37Z|checkout|I|POST /api/cart 200 46ms
+2025-03-14T08:43:38Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T08:44:01Z|checkout|I|GET /api/cart 200 28ms
+2025-03-14T08:44:27Z|checkout|I|GET /api/cart 200 29ms
+2025-03-14T08:44:52Z|checkout|I|GET /api/cart 200 36ms
+2025-03-14T08:45:14Z|checkout|I|GET /health 200 85ms
+2025-03-14T08:45:39Z|checkout|I|POST /api/cart 200 60ms
+2025-03-14T08:46:05Z|checkout|I|GET /api/products 200 52ms
+2025-03-14T08:46:33Z|checkout|I|GET /api/orders 200 51ms
+2025-03-14T08:46:55Z|checkout|I|GET /health 200 37ms
+2025-03-14T08:47:21Z|checkout|I|GET /api/orders 200 29ms
+2025-03-14T08:47:49Z|checkout|I|GET /api/orders 200 45ms
+2025-03-14T08:48:12Z|checkout|I|GET /api/cart 200 40ms
+2025-03-14T08:48:35Z|checkout|I|GET /api/cart 200 79ms
+2025-03-14T08:49:00Z|checkout|I|GET /health 200 32ms
+2025-03-14T08:49:23Z|checkout|I|GET /api/products 200 43ms
+2025-03-14T08:49:50Z|checkout|I|GET /api/cart 200 60ms
+2025-03-14T08:50:12Z|checkout|I|POST /api/cart 200 18ms
+2025-03-14T08:50:39Z|checkout|I|GET /api/orders 200 79ms
+2025-03-14T08:51:04Z|checkout|I|POST /api/cart 200 25ms
+2025-03-14T08:51:05Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T08:51:31Z|checkout|I|GET /api/orders 200 67ms
+2025-03-14T08:51:55Z|checkout|I|GET /api/orders 200 65ms
+2025-03-14T08:52:23Z|checkout|I|GET /api/cart 200 65ms
+2025-03-14T08:52:48Z|checkout|I|GET /api/products 200 20ms
+2025-03-14T08:53:16Z|checkout|I|GET /api/cart 200 31ms
+2025-03-14T08:53:40Z|checkout|I|GET /api/orders 200 34ms
+2025-03-14T08:54:05Z|checkout|I|POST /api/cart 200 27ms
+2025-03-14T08:54:30Z|checkout|I|GET /api/cart 200 87ms
+2025-03-14T08:54:58Z|checkout|I|GET /api/cart 200 74ms
+2025-03-14T08:55:26Z|checkout|I|GET /health 200 62ms
+2025-03-14T08:55:53Z|checkout|I|POST /api/cart 200 75ms
+2025-03-14T08:56:20Z|checkout|I|GET /api/orders 200 82ms
+2025-03-14T08:56:47Z|checkout|I|GET /health 200 18ms
+2025-03-14T08:57:15Z|checkout|I|GET /api/products 200 89ms
+2025-03-14T08:57:38Z|checkout|I|GET /api/orders 200 59ms
+2025-03-14T08:57:39Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T08:58:01Z|checkout|I|GET /health 200 56ms
+2025-03-14T08:58:25Z|checkout|I|GET /api/orders 200 52ms
+2025-03-14T08:58:52Z|checkout|I|POST /api/cart 200 45ms
+2025-03-14T08:59:15Z|checkout|I|GET /health 200 18ms
+2025-03-14T08:59:43Z|checkout|I|POST /api/cart 200 41ms
+2025-03-14T09:00:08Z|checkout|I|GET /api/cart 200 78ms
+2025-03-14T09:00:34Z|checkout|I|GET /health 200 63ms
+2025-03-14T09:01:01Z|checkout|I|GET /api/orders 200 73ms
+2025-03-14T09:01:27Z|checkout|I|GET /api/cart 200 74ms
+2025-03-14T09:01:54Z|checkout|I|GET /api/orders 200 79ms
+2025-03-14T09:02:20Z|checkout|I|GET /health 200 50ms
+2025-03-14T09:02:47Z|checkout|I|POST /api/cart 200 56ms
+2025-03-14T09:03:00Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:14Z|checkout|I|POST /api/cart 200 30ms
+2025-03-14T09:03:17Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:20Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:40Z|checkout|I|GET /api/products 200 38ms
+2025-03-14T09:03:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:03:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:02Z|checkout|I|GET /health 200 58ms
+2025-03-14T09:04:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:28Z|checkout|I|GET /api/orders 200 28ms
+2025-03-14T09:04:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:50Z|checkout|I|GET /api/products 200 73ms
+2025-03-14T09:04:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:04:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:00Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:13Z|checkout|I|POST /api/cart 200 63ms
+2025-03-14T09:05:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:14Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T09:05:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:37Z|checkout|I|POST /api/cart 200 62ms
+2025-03-14T09:05:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:05:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:00Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:03Z|checkout|I|GET /api/orders 200 32ms
+2025-03-14T09:06:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:28Z|checkout|I|GET /api/products 200 50ms
+2025-03-14T09:06:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:51Z|checkout|I|GET /api/orders 200 24ms
+2025-03-14T09:06:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:06:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:11Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:17Z|checkout|I|GET /api/products 200 37ms
+2025-03-14T09:07:20Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:41Z|checkout|I|GET /api/orders 200 31ms
+2025-03-14T09:07:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:07:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:02Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:04Z|checkout|I|GET /health 200 33ms
+2025-03-14T09:08:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:11Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:28Z|checkout|I|GET /api/products 200 45ms
+2025-03-14T09:08:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:52Z|checkout|I|GET /api/cart 200 35ms
+2025-03-14T09:08:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:08:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:20Z|checkout|I|GET /api/orders 200 45ms
+2025-03-14T09:09:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:45Z|checkout|I|GET /api/products 200 80ms
+2025-03-14T09:09:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:51Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:09:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:11Z|checkout|I|GET /api/products 200 42ms
+2025-03-14T09:10:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:37Z|checkout|I|GET /api/orders 200 46ms
+2025-03-14T09:10:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:10:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:00Z|checkout|I|GET /api/products 200 46ms
+2025-03-14T09:11:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:11Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:20Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:25Z|checkout|I|GET /health 200 53ms
+2025-03-14T09:11:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:51Z|checkout|I|GET /api/cart 200 90ms
+2025-03-14T09:11:51Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:11:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:08Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:18Z|checkout|I|GET /api/orders 200 70ms
+2025-03-14T09:12:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:44Z|checkout|I|GET /api/orders 200 22ms
+2025-03-14T09:12:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:12:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:05Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:08Z|checkout|I|GET /api/products 200 50ms
+2025-03-14T09:13:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:33Z|checkout|I|GET /api/products 200 56ms
+2025-03-14T09:13:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:13:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:00Z|checkout|I|GET /health 200 65ms
+2025-03-14T09:14:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:08Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:17Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:20Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:22Z|checkout|I|GET /api/products 200 41ms
+2025-03-14T09:14:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:48Z|checkout|I|GET /api/products 200 48ms
+2025-03-14T09:14:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:14:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:09Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:14Z|checkout|I|GET /api/cart 200 64ms
+2025-03-14T09:15:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:41Z|checkout|I|GET /api/products 200 59ms
+2025-03-14T09:15:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:15:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:06Z|checkout|I|GET /api/products 200 19ms
+2025-03-14T09:16:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:09Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:17Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:28Z|checkout|I|GET /health 200 26ms
+2025-03-14T09:16:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:16:55Z|checkout|I|GET /api/orders 200 21ms
+2025-03-14T09:16:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:00Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:23Z|checkout|I|GET /health 200 85ms
+2025-03-14T09:17:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:47Z|checkout|I|GET /api/cart 200 40ms
+2025-03-14T09:17:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:17:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:09Z|checkout|I|GET /api/products 200 32ms
+2025-03-14T09:18:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:20Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:37Z|checkout|I|GET /api/cart 200 86ms
+2025-03-14T09:18:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:18:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:00Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:03Z|checkout|I|GET /health 200 51ms
+2025-03-14T09:19:05Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:17Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:20Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:28Z|checkout|I|POST /api/cart 200 18ms
+2025-03-14T09:19:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:19:53Z|checkout|I|POST /api/cart 200 40ms
+2025-03-14T09:19:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:09Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:21Z|checkout|I|POST /api/cart 200 22ms
+2025-03-14T09:20:22Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T09:20:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:49Z|checkout|I|GET /api/cart 200 18ms
+2025-03-14T09:20:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:20:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:08Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:12Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:17Z|checkout|I|GET /api/orders 200 78ms
+2025-03-14T09:21:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:43Z|checkout|I|GET /api/products 200 79ms
+2025-03-14T09:21:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:51Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:21:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:08Z|checkout|I|GET /api/cart 200 44ms
+2025-03-14T09:22:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:31Z|checkout|I|GET /api/orders 200 45ms
+2025-03-14T09:22:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:54Z|checkout|I|POST /api/cart 200 71ms
+2025-03-14T09:22:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:22:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:08Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:11Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:19Z|checkout|I|POST /api/cart 200 37ms
+2025-03-14T09:23:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:47Z|checkout|I|POST /api/cart 200 42ms
+2025-03-14T09:23:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:23:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:00Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:12Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:13Z|checkout|I|GET /api/orders 200 82ms
+2025-03-14T09:24:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:38Z|checkout|I|GET /health 200 23ms
+2025-03-14T09:24:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:24:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:05Z|checkout|I|GET /api/orders 200 27ms
+2025-03-14T09:25:09Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:12Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:17Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:27Z|checkout|I|GET /health 200 42ms
+2025-03-14T09:25:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:25:55Z|checkout|I|GET /api/orders 200 84ms
+2025-03-14T09:25:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:02Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:20Z|checkout|I|POST /api/cart 200 41ms
+2025-03-14T09:26:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:48Z|checkout|I|GET /api/orders 200 46ms
+2025-03-14T09:26:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:26:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:14Z|checkout|I|GET /health 200 55ms
+2025-03-14T09:27:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:36Z|checkout|I|GET /api/orders 200 55ms
+2025-03-14T09:27:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:27:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:02Z|checkout|I|GET /api/cart 200 44ms
+2025-03-14T09:28:02Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:17Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:20Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:28Z|checkout|I|GET /health 200 87ms
+2025-03-14T09:28:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:54Z|checkout|I|GET /api/products 200 29ms
+2025-03-14T09:28:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:28:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:02Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:22Z|checkout|I|GET /health 200 87ms
+2025-03-14T09:29:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:45Z|checkout|I|GET /health 200 43ms
+2025-03-14T09:29:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:29:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:05Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:08Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:13Z|checkout|I|POST /api/cart 200 71ms
+2025-03-14T09:30:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:38Z|checkout|I|GET /api/orders 200 74ms
+2025-03-14T09:30:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:30:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:02Z|checkout|I|GET /api/cart 200 73ms
+2025-03-14T09:31:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:24Z|checkout|I|POST /api/cart 200 64ms
+2025-03-14T09:31:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:39Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:49Z|checkout|I|GET /api/products 200 63ms
+2025-03-14T09:31:51Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:31:58Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:09Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:17Z|checkout|I|POST /api/cart 200 37ms
+2025-03-14T09:32:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:27Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:44Z|checkout|I|GET /health 200 50ms
+2025-03-14T09:32:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:32:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:09Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:10Z|checkout|I|GET /api/products 200 82ms
+2025-03-14T09:33:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:36Z|checkout|I|GET /api/orders 200 37ms
+2025-03-14T09:33:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:33:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:02Z|checkout|I|POST /api/cart 200 77ms
+2025-03-14T09:34:05Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:09Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:13Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:25Z|checkout|I|GET /health 200 57ms
+2025-03-14T09:34:29Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:32Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:45Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:49Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:53Z|checkout|I|GET /health 200 23ms
+2025-03-14T09:34:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:34:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:00Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:05Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:15Z|checkout|I|POST /api/cart 200 59ms
+2025-03-14T09:35:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:38Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:39Z|checkout|I|GET /health 200 18ms
+2025-03-14T09:35:42Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:52Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:35:57Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:02Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:03Z|checkout|I|GET /api/cart 200 52ms
+2025-03-14T09:36:06Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:11Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:21Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:25Z|checkout|I|GET /health 200 62ms
+2025-03-14T09:36:25Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:51Z|checkout|I|GET /health 200 18ms
+2025-03-14T09:36:51Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:36:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:03Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:12Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:16Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:17Z|checkout|I|GET /api/cart 200 44ms
+2025-03-14T09:37:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:24Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:28Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:33Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:36Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:39Z|checkout|I|GET /health 200 63ms
+2025-03-14T09:37:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:48Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:53Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:37:56Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:01Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:02Z|checkout|I|GET /health 200 70ms
+2025-03-14T09:38:05Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:08Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:12Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:15Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:18Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:23Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:28Z|checkout|I|GET /api/orders 200 25ms
+2025-03-14T09:38:31Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:35Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:40Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:43Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:46Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:51Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:54Z|checkout|I|GET /health 200 48ms
+2025-03-14T09:38:54Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:38:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:04Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:07Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:10Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:14Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:17Z|checkout|I|POST /api/cart 200 39ms
+2025-03-14T09:39:19Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:22Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:26Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:30Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:34Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:37Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:41Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:43Z|checkout|I|POST /api/cart 200 63ms
+2025-03-14T09:39:44Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:47Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:50Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:55Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:39:59Z|checkout|E|ReferenceError: SESSION_SECRET is not defined
+    at loadSession (/app/config/session.js:9:11)
+    at app.use (/app/src/server.js:31:3)
+2025-03-14T09:40:11Z|checkout|I|GET /api/cart 200 38ms
+2025-03-14T09:40:37Z|checkout|I|GET /health 200 75ms
+2025-03-14T09:40:59Z|checkout|I|GET /health 200 23ms
+2025-03-14T09:41:24Z|checkout|I|GET /api/products 200 53ms
+2025-03-14T09:41:47Z|checkout|I|GET /api/products 200 72ms
+2025-03-14T09:42:14Z|checkout|I|GET /api/products 200 66ms
+2025-03-14T09:42:40Z|checkout|I|GET /health 200 49ms
+2025-03-14T09:43:07Z|checkout|I|GET /api/orders 200 72ms
+2025-03-14T09:43:32Z|checkout|I|GET /api/orders 200 83ms
+2025-03-14T09:43:58Z|checkout|I|GET /health 200 40ms
+2025-03-14T09:44:20Z|checkout|I|GET /api/orders 200 42ms
+2025-03-14T09:44:47Z|checkout|I|GET /api/cart 200 87ms
+2025-03-14T09:44:48Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T09:45:14Z|checkout|I|GET /api/cart 200 23ms
+2025-03-14T09:45:36Z|checkout|I|POST /api/cart 200 74ms
+2025-03-14T09:46:03Z|checkout|I|GET /health 200 33ms
+2025-03-14T09:46:26Z|checkout|I|GET /api/orders 200 19ms
+2025-03-14T09:46:53Z|checkout|I|POST /api/cart 200 49ms
+2025-03-14T09:47:18Z|checkout|I|GET /api/products 200 71ms
+2025-03-14T09:47:41Z|checkout|I|POST /api/cart 200 45ms
+2025-03-14T09:48:03Z|checkout|I|GET /api/products 200 77ms
+2025-03-14T09:48:25Z|checkout|I|GET /api/cart 200 55ms
+2025-03-14T09:48:52Z|checkout|I|POST /api/cart 200 86ms
+2025-03-14T09:49:18Z|checkout|I|POST /api/cart 200 46ms
+2025-03-14T09:49:42Z|checkout|I|GET /health 200 64ms
+2025-03-14T09:50:06Z|checkout|I|GET /api/products 200 73ms
+2025-03-14T09:50:30Z|checkout|I|GET /api/products 200 62ms
+2025-03-14T09:50:56Z|checkout|I|GET /api/products 200 52ms
+2025-03-14T09:51:20Z|checkout|I|GET /health 200 23ms
+2025-03-14T09:51:42Z|checkout|I|GET /api/cart 200 19ms
+2025-03-14T09:52:06Z|checkout|I|GET /api/orders 200 72ms
+2025-03-14T09:52:29Z|checkout|I|GET /api/orders 200 32ms
+2025-03-14T09:52:57Z|checkout|I|GET /api/cart 200 46ms
+2025-03-14T09:53:23Z|checkout|I|GET /api/cart 200 19ms
+2025-03-14T09:53:47Z|checkout|I|GET /api/products 200 27ms
+2025-03-14T09:54:14Z|checkout|I|POST /api/cart 200 88ms
+2025-03-14T09:54:42Z|checkout|I|GET /api/products 200 36ms
+2025-03-14T09:55:08Z|checkout|I|GET /api/products 200 53ms
+2025-03-14T09:55:34Z|checkout|I|GET /api/products 200 56ms
+2025-03-14T09:55:59Z|checkout|I|GET /health 200 18ms
+2025-03-14T09:56:23Z|checkout|I|POST /api/cart 200 36ms
+2025-03-14T09:56:24Z|checkout|W|Cache miss ratio above 40%
+2025-03-14T09:56:47Z|checkout|I|GET /api/orders 200 34ms
+2025-03-14T09:57:13Z|checkout|I|POST /api/cart 200 63ms
+2025-03-14T09:57:40Z|checkout|I|GET /health 200 43ms
+2025-03-14T09:58:07Z|checkout|I|GET /api/products 200 59ms
+2025-03-14T09:58:29Z|checkout|I|GET /api/cart 200 50ms
+2025-03-14T09:58:54Z|checkout|I|GET /health 200 72ms
+2025-03-14T09:59:18Z|checkout|I|GET /api/cart 200 19ms
+2025-03-14T09:59:42Z|checkout|I|GET /api/orders 200 40ms

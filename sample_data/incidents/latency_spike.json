@@ -1,0 +1,16 @@
+{
+  "id": "latency_spike",
+  "title": "API latency spike",
+  "description": "p95 latency jumped from ~120ms to over 2s.",
+  "service": "shop-api",
+  "goal": "API response times spiked a little after 09:30 UTC and customers report slow pages. Find the root cause and verify it.",
+  "incident_time": "2025-03-14T09:40:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/latency_spike.log",
+    "deployments": "deployments/latency_spike.json",
+    "metrics": "metrics/latency_spike.csv",
+    "database": "latency_spike.sqlite",
+    "api": "/demo/latency_spike/health"
+  }
+}

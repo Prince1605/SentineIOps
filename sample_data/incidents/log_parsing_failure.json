@@ -1,0 +1,16 @@
+{
+  "id": "log_parsing_failure",
+  "title": "Unfamiliar log format",
+  "description": "Legacy service logs use a pipe-delimited format the standard parsers cannot read.",
+  "service": "shop-api",
+  "goal": "Our checkout service has been failing since shortly after the 09:02 UTC release. The logs look different from our usual format. Find the root cause.",
+  "incident_time": "2025-03-14T09:15:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/log_parsing_failure.log",
+    "deployments": "deployments/log_parsing_failure.json",
+    "metrics": "metrics/log_parsing_failure.csv",
+    "database": "log_parsing_failure.sqlite",
+    "api": "/demo/log_parsing_failure/health"
+  }
+}

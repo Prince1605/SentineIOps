@@ -1,0 +1,16 @@
+{
+  "id": "auth_failure_spike",
+  "title": "Authentication failure spike",
+  "description": "Many users are being logged out with 401 responses.",
+  "service": "shop-api",
+  "goal": "Users are getting logged out and seeing authentication errors since about 09:20 UTC. Find out what is happening and back it with evidence.",
+  "incident_time": "2025-03-14T09:30:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/auth_failure_spike.log",
+    "deployments": "deployments/auth_failure_spike.json",
+    "metrics": "metrics/auth_failure_spike.csv",
+    "database": "auth_failure_spike.sqlite",
+    "api": "/demo/auth_failure_spike/health"
+  }
+}

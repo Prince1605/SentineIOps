@@ -1,0 +1,16 @@
+{
+  "id": "conflicting_evidence",
+  "title": "Conflicting evidence",
+  "description": "Errors look deployment-related but also existed before the release; CPU is saturated.",
+  "service": "shop-api",
+  "goal": "502 errors are reported and a release went out at 09:10 UTC. Determine whether the deployment caused it, and be careful about what you can prove.",
+  "incident_time": "2025-03-14T09:30:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/conflicting_evidence.log",
+    "deployments": "deployments/conflicting_evidence.json",
+    "metrics": "metrics/conflicting_evidence.csv",
+    "database": "conflicting_evidence.sqlite",
+    "api": "/demo/conflicting_evidence/health"
+  }
+}

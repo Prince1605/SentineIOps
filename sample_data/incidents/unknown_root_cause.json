@@ -1,0 +1,16 @@
+{
+  "id": "unknown_root_cause",
+  "title": "Root cause cannot be established",
+  "description": "Sporadic generic 500s with no stack traces, no deployment, normal metrics.",
+  "service": "shop-api",
+  "goal": "A few customers see random 500 errors today. Find the root cause if you can; do not guess.",
+  "incident_time": "2025-03-14T09:30:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/unknown_root_cause.log",
+    "deployments": "deployments/unknown_root_cause.json",
+    "metrics": "metrics/unknown_root_cause.csv",
+    "database": "unknown_root_cause.sqlite",
+    "api": "/demo/unknown_root_cause/health"
+  }
+}

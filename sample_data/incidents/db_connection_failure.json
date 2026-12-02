@@ -1,0 +1,16 @@
+{
+  "id": "db_connection_failure",
+  "title": "Database connection failure",
+  "description": "Orders API returns errors; users cannot check out.",
+  "service": "shop-api",
+  "goal": "Our shop API is failing requests since about 09:12 UTC. Investigate why, verify with evidence and recommend a fix.",
+  "incident_time": "2025-03-14T09:20:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/db_connection_failure.log",
+    "deployments": "deployments/db_connection_failure.json",
+    "metrics": "metrics/db_connection_failure.csv",
+    "database": "db_connection_failure.sqlite",
+    "api": "/demo/db_connection_failure/health"
+  }
+}

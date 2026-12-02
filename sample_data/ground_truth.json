@@ -1,0 +1,94 @@
+{
+  "db_connection_failure": {
+    "expected_root_cause": "db_connection_failure",
+    "expect_verified": true,
+    "acceptable_statuses": [
+      "verified"
+    ],
+    "expected_evidence": [
+      "exception_group:db",
+      "db_status"
+    ]
+  },
+  "bad_deploy_http500": {
+    "expected_root_cause": "bad_deployment",
+    "expect_verified": true,
+    "acceptable_statuses": [
+      "verified"
+    ],
+    "expected_evidence": [
+      "exception_group:other",
+      "deployment_proximity",
+      "pivot_comparison"
+    ]
+  },
+  "latency_spike": {
+    "expected_root_cause": "latency_degradation",
+    "expect_verified": true,
+    "acceptable_statuses": [
+      "verified"
+    ],
+    "expected_evidence": [
+      "metric_anomaly:latency_p95_ms",
+      "exception_group:latency"
+    ]
+  },
+  "memory_exhaustion": {
+    "expected_root_cause": "memory_exhaustion",
+    "expect_verified": true,
+    "acceptable_statuses": [
+      "verified"
+    ],
+    "expected_evidence": [
+      "metric_anomaly:memory_percent",
+      "exception_group:memory"
+    ]
+  },
+  "auth_failure_spike": {
+    "expected_root_cause": "auth_failure_spike",
+    "expect_verified": true,
+    "acceptable_statuses": [
+      "verified"
+    ],
+    "expected_evidence": [
+      "exception_group:auth",
+      "error_spike"
+    ]
+  },
+  "log_parsing_failure": {
+    "expected_root_cause": "bad_deployment",
+    "expect_verified": true,
+    "acceptable_statuses": [
+      "verified"
+    ],
+    "expected_evidence": [
+      "exception_group:other",
+      "deployment_proximity",
+      "pivot_comparison"
+    ]
+  },
+  "conflicting_evidence": {
+    "expected_root_cause": null,
+    "expect_verified": false,
+    "acceptable_statuses": [
+      "suspected",
+      "inconclusive"
+    ],
+    "expected_evidence": [
+      "deployment_proximity",
+      "pivot_comparison",
+      "metric_anomaly:cpu_percent"
+    ]
+  },
+  "unknown_root_cause": {
+    "expected_root_cause": null,
+    "expect_verified": false,
+    "acceptable_statuses": [
+      "inconclusive"
+    ],
+    "expected_evidence": [
+      "error_window",
+      "deployment_proximity"
+    ]
+  }
+}

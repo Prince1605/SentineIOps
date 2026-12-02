@@ -1,0 +1,39 @@
+[
+  {
+    "id": "dep-198",
+    "timestamp": "2025-03-11T14:20:00Z",
+    "version": "2.12.0",
+    "commit": "91ac0de",
+    "author": "dev-a",
+    "message": "feat: wishlist page",
+    "status": "success",
+    "changed_files": [
+      "src/wishlist.js"
+    ]
+  },
+  {
+    "id": "dep-205",
+    "timestamp": "2025-03-13T16:00:00Z",
+    "version": "2.13.4",
+    "commit": "5be12f0",
+    "author": "dev-b",
+    "message": "fix: cart rounding",
+    "status": "success",
+    "changed_files": [
+      "src/cart.js"
+    ]
+  },
+  {
+    "id": "dep-216",
+    "timestamp": "2025-03-14T09:02:00Z",
+    "version": "3.0.1",
+    "commit": "b7d20ee",
+    "author": "dev-d",
+    "message": "chore: rename environment variables",
+    "status": "success",
+    "changed_files": [
+      ".env.example",
+      "config/session.js"
+    ]
+  }
+]

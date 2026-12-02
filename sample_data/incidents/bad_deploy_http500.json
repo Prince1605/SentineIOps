@@ -1,0 +1,16 @@
+{
+  "id": "bad_deploy_http500",
+  "title": "HTTP 500 after deployment",
+  "description": "Node.js app returns HTTP 500 after the latest deployment.",
+  "service": "shop-api",
+  "goal": "Investigate why my Node.js application started returning HTTP 500 errors after the latest deployment. Identify the likely root cause, verify your findings using available evidence, and recommend a fix.",
+  "incident_time": "2025-03-14T09:20:00Z",
+  "synthetic": true,
+  "data_sources": {
+    "logs": "logs/bad_deploy_http500.log",
+    "deployments": "deployments/bad_deploy_http500.json",
+    "metrics": "metrics/bad_deploy_http500.csv",
+    "database": "bad_deploy_http500.sqlite",
+    "api": "/demo/bad_deploy_http500/health"
+  }
+}
