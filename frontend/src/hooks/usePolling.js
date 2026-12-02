@@ -12,7 +12,14 @@ export function useInvestigation(id) {
   useEffect(() => {
     let stop = false
     let timer
-    setEvents([]); setStatus('queued'); setDetail(null); last.current = 0
+    setEvents([])
+    setStatus('queued')
+    setDetail(null)
+    setError(null)
+    last.current = 0
+
+    api.get(id).then((d) => { if (!stop) setDetail(d) }).catch(() => { /* handled by event poll */ })
+
     const tick = async () => {
       try {
         const r = await api.events(id, last.current)
@@ -22,14 +29,25 @@ export function useInvestigation(id) {
           setEvents((e) => [...e, ...r.events])
         }
         setStatus(r.status)
-        if (r.status === 'queued' || r.status === 'running') timer = setTimeout(tick, 800)
-        else setDetail(await api.get(id))
+        setError(null)
+        if (r.status === 'queued' || r.status === 'running') {
+          timer = setTimeout(tick, 800)
+        } else {
+          const full = await api.get(id)
+          if (!stop) setDetail(full)
+        }
       } catch (e) {
-        if (!stop) { setError(e.message); timer = setTimeout(tick, 2500) }
+        if (!stop) {
+          setError(e.message)
+          timer = setTimeout(tick, 2500)
+        }
       }
     }
     tick()
-    return () => { stop = true; clearTimeout(timer) }
+    return () => {
+      stop = true
+      clearTimeout(timer)
+    }
   }, [id])
 
   return { events, status, detail, error }

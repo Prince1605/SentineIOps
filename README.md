@@ -1,21 +1,15 @@
 # SentinelOps: Autonomous AI-Powered Production Incident Investigator
 
-An agentic AI system that behaves like a junior SRE: given a high-level incident goal it **plans dynamically, chooses tools, reads the evidence, recovers from failures, and writes an evidence-backed report**, without ever presenting a guess as a fact.
+**SentinelOps** is an agentic SRE assistant that investigates production incidents end-to-end. Given a high-level symptom or goal (for example, *"Investigate why `shop-api` started returning HTTP 500 errors after the latest deployment"*), the system **plans its own diagnostic steps, runs inspection tools, recovers from tool failures, cross-checks evidence, and compiles an evidence-backed post-mortem report**—without ever presenting an unverified guess as a confirmed root cause.
 
-> Take-home for *Agentic AI Engineer Intern*. Everything runs on **synthetic data** (no dataset was provided); see `docs/assumptions.md`.
+> **Note on data & offline mode:** Everything runs out of the box on deterministic synthetic incident fixtures (`sample_data/`) with `LLM_MODE=mock`—no external cloud services or API keys are required to test or evaluate the project. See [`docs/assumptions.md`](docs/assumptions.md).
 
-**How to run / deploy → [HOW_TO_RUN_AND_DEPLOY.md](HOW_TO_RUN_AND_DEPLOY.md)**
+---
 
-## Requirement map (a)–(e)
-| Requirement | Where it is demonstrated |
-|---|---|
-| (a) Accept a high-level goal | `POST /api/investigations`, `MockLLM/OpenAILLM.parse_goal` → `GoalSpec`; asks for missing info (`needs_input`) instead of inventing it |
-| (b) Autonomous decomposition | LLM-proposed plan, then **re-planned after every observation** (tasks added/modified/skipped by reflection) |
-| (c) ≥2 distinct tools | 6 registry tools: log analyzer, error-pattern detector, deployment inspector, metrics analyzer, API health checker, DB health checker |
-| (d) Self-correction | `agent/recovery.py`: parser fallback, bounded retries with backoff, TCP fallback for API timeouts, empty-result widening; limits + duplicate/loop prevention |
-| (e) Structured report | JSON + Markdown with plan, evidence, timeline, failures, recoveries, limitations |
+## How It Works
 
-## Architecture in one picture
+Instead of letting an LLM execute arbitrary actions, SentinelOps pairs a planner/reflector with strict code-enforced guardrails:
+
 ```mermaid
 flowchart TD
   U[User goal] --> API[FastAPI] --> SVC[Investigation service]
@@ -31,13 +25,95 @@ flowchart TD
   V --> RP[Report JSON + Markdown]
   C --> EV[(SQLite event log)] --> UI[React dashboard polling events]
 ```
-The LLM only **proposes**. Code enforces: permitted tools, argument schemas, execution limits, retry policy, and the rule that "verified" requires two independent tools and no contradicting evidence (`agent/analysis.py::validate_hypotheses` downgrades overclaims).
 
-## Quick start
+- **Code enforces safety & honesty:** Tool allow-lists, argument schemas, iteration/call budgets, retry policies, and verification rules (`verified` requires corroboration from at least two independent tools and zero contradicting evidence in `agent/analysis.py::validate_hypotheses`) are all enforced deterministically in Python.
+- **Asks instead of guessing:** If a custom goal lacks required context (such as which service or data sources to check), the agent pauses in `needs_input` and asks clarifying questions rather than fabricating parameters.
+
+---
+
+## Requirement Map (a)–(e)
+
+| Requirement | Where it is demonstrated |
+|---|---|
+| **(a) Accept a high-level goal** | `POST /api/investigations`, `MockLLM/OpenAILLM.parse_goal` → `GoalSpec`; requests missing info (`needs_input`) instead of inventing it |
+| **(b) Autonomous decomposition** | LLM-proposed plan, dynamically **re-planned after every observation** (tasks added, modified, or skipped during reflection) |
+| **(c) ≥ 2 distinct tools** | 6 registry tools: `log_analyzer`, `error_pattern_detector`, `deployment_inspector`, `metrics_analyzer`, `api_health_checker`, `database_health_checker` |
+| **(d) Self-correction** | `agent/recovery.py`: parser fallback, bounded retries with exponential backoff, TCP fallback for API timeouts, empty-result widening, loop prevention |
+| **(e) Structured report** | JSON + Markdown post-mortem with executive summary, error timeline chart, ranked hypotheses, evidence catalog, recoveries, and limitations |
+
+---
+
+## Quick Start & How to Use It
+
+**Prerequisites:** Python 3.12+ and Node.js 20+.
+
+### 1. Run Locally (Development — Two Terminals)
+
+**Terminal 1 — Backend (port `8000`):**
 ```bash
-cd backend && pip install -r requirements.txt && python -m pytest tests -q
-python -m uvicorn app.main:app --port 8000      # + cd ../frontend && npm install && npm run dev
+cd backend
+python -m venv .venv
+# Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env               # Windows: copy .env.example .env
+python -m uvicorn app.main:app --reload --port 8000
 ```
 
-## Docs
-`docs/architecture.md` · `docs/agent-design.md` · `docs/tools.md` · `docs/testing.md` · `docs/assumptions.md` · `docs/benchmark_results.md`
+**Terminal 2 — Frontend (port `5173`, proxies `/api` to backend):**
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open **http://localhost:5173** in your browser. *(For single-process production mode or cloud deployment instructions, see [`HOW_TO_RUN_AND_DEPLOY.md`](HOW_TO_RUN_AND_DEPLOY.md).)*
+
+### 2. Using the Web Interface
+
+1. **Overview Dashboard (`/`):** View KPI summaries (completed runs, verified root causes, total tool calls, recovery attempts), filter/search past investigations, and jump straight to recent findings.
+2. **Start an Investigation (`/new`):**
+   - Pick any **synthetic incident scenario** on the left (e.g., *HTTP 500 after deployment*, *Database connection exhaustion*, *Unfamiliar log format*) **or** write a custom goal.
+   - Toggle which **data sources** the agent is allowed to inspect (`logs`, `deployments`, `metrics`, `api`, `database`) and adjust iteration/tool-call guardrails.
+   - *(Optional)* Select a **Simulated fault injection** (e.g., *Log analyzer times out once* or *API probe times out*) to watch the recovery engine adapt in real time.
+3. **Watch Live Execution (`/i/<id>`):**
+   - **Agent execution tab:** Watch the dynamic plan progress bar and live event timeline stream in (plan creation, tool calls, raw observations, reflections, and automatic recoveries).
+   - **Findings tab:** Review ranked hypotheses (`Verified`, `Suspected`, `Inconclusive`, `Unverified`), severity assessment, and supporting vs. contradicting evidence.
+   - **Final report tab:** Inspect the error-frequency chart, correlated incident timeline, recovery log, recommendations, and export the full report as **JSON** or **Markdown**.
+
+### 3. Optional: Enable a Real LLM (OpenAI)
+
+By default, `LLM_MODE=mock` runs offline at zero cost. To use OpenAI instead, update `backend/.env`:
+```env
+LLM_MODE=openai
+OPENAI_API_KEY=sk-...
+OPENAI_MODEL=gpt-4o-mini
+```
+Restart the backend. Guardrails, tool schemas, and evidence verification rules remain enforced by code, and any API failure automatically falls back to the deterministic engine (logged as an `llm_error` event).
+
+---
+
+## Tests & Benchmarks
+
+Run the test suite and deterministic scenario benchmark from `backend/`:
+```bash
+cd backend
+python -m pytest tests -q
+python benchmark.py
+```
+
+---
+
+## Repository Structure
+
+```text
+SentinelOps/
+├── backend/                  # FastAPI app, agent controller, 6 tools, recovery engine, SQLite DB, pytest suite
+├── frontend/                 # React + Vite + Tailwind CSS dashboard UI
+├── sample_data/              # Deterministic synthetic logs, metrics, deployments, DBs, and ground truth
+├── docs/                     # Architecture, agent design, tools, testing, assumptions, benchmark results
+├── HOW_TO_RUN_AND_DEPLOY.md  # Local production build & free hosting deployment guide
+└── README.md
+```
+
+**Documentation:**
+[`docs/architecture.md`](docs/architecture.md) · [`docs/agent-design.md`](docs/agent-design.md) · [`docs/tools.md`](docs/tools.md) · [`docs/testing.md`](docs/testing.md) · [`docs/assumptions.md`](docs/assumptions.md) · [`docs/benchmark_results.md`](docs/benchmark_results.md)
